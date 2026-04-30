@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo" aria-label="홈으로 이동">
+        <img src="rsc1/vETt1d0hv2BoEUxOb5ikTNfl_AnzwXMtKNJFK3tza6shSX63WM_KCQOr72O9q-4b5YJ0gAVGoTwloiofWdIldjJKdi0g5ggp_MhSa6ApWZ-4F0SWFXOpGEddBIz9rzo1kzimYI95BTYESP39uWEqqw.svg" alt="Portfolio Logo">
+      </a>
+      <button class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#hero">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-content">
+        <p class="hero-kicker">Frontend Developer</p>
+        <h1>브랜드와 사용자를 연결하는<br>모던 웹 경험을 만듭니다.</h1>
+        <p class="hero-description">
+          빠르고 직관적인 인터페이스를 설계하고 구현합니다.
+          깔끔한 디자인과 실용적인 기능으로 기억에 남는 서비스를 만듭니다.
+        </p>
+        <a href="#projects" class="btn-primary">프로젝트 보기</a>
+      </div>
+      <div class="hero-image" role="img" aria-label="추상적인 모던 그라디언트 이미지"></div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Commerce Redesign</h3>
+            <p>온라인 쇼핑 경험을 개선한 리디자인 프로젝트. 구매 전환율과 체류 시간을 향상시켰습니다.</p>
+            <a href="#" aria-label="Commerce Redesign 자세히 보기">View Detail</a>
+          </article>
+          <article class="project-card">
+            <h3>Travel Planner App</h3>
+            <p>여행 일정과 예산을 한 번에 관리하는 웹앱. 모바일 우선 UX로 접근성을 높였습니다.</p>
+            <a href="#" aria-label="Travel Planner App 자세히 보기">View Detail</a>
+          </article>
+          <article class="project-card">
+            <h3>Analytics Dashboard</h3>
+            <p>데이터 시각화 중심의 대시보드. 복잡한 지표를 직관적으로 확인할 수 있도록 설계했습니다.</p>
+            <a href="#" aria-label="Analytics Dashboard 자세히 보기">View Detail</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-wrap">
+        <div class="contact-text">
+          <h2>Contact Me</h2>
+          <p>협업 또는 프로젝트 문의를 남겨주세요. 빠르게 답변드리겠습니다.</p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label for="name">이름</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">이메일</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">메시지</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn-primary">메시지 보내기</button>
+          <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 DK Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
